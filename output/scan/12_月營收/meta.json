@@ -1,0 +1,19 @@
+{
+  "index": 12,
+  "tab": "月營收",
+  "dir": "12_月營收",
+  "url": "https://pro.uanalyze.com.tw/lab/dashboard/tumdpro/monthly-revenue",
+  "title": "優分析 UAnalyze 達人策略－月營收",
+  "pageHeight": 1000,
+  "hintCount": 4,
+  "tableCount": 1,
+  "chartCount": 13,
+  "controlCount": 3,
+  "headings": [
+    "翁傳恩",
+    "1",
+    "我的最愛 1"
+  ],
+  "cardTitles": [],
+  "networkCount": 7
+}

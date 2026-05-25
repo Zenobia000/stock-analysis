@@ -1,0 +1,34 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "可輸入日期 / 標題 / 想法 / 決策",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  }
+]

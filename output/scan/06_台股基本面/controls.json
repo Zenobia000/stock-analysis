@@ -1,0 +1,10 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  }
+]

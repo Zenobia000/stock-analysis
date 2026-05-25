@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.local
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.poetry/
+
+# Playwright
+.playwright/
+storage_state.json
+auth.json
+
+# Build / cache
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Output (large)
+output/screenshots/
+output/raw/
+output/verify/
+
+# Runtime caches & logs
+.cache/
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

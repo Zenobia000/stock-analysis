@@ -1,0 +1,125 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua60297_cp",
+    "nearby": "條件一：季 EPS 超法人預期 (%)",
+    "options": [
+      "全部",
+      "20% 以上",
+      "10% 以上",
+      "0% 以上",
+      "0% 以下",
+      "-10% 以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua60299_cp",
+    "nearby": "條件二：季毛利率超法人預期 (%)",
+    "options": [
+      "全部",
+      "10% 以上",
+      "5% 以上",
+      "0% 以上",
+      "0% 以下",
+      "-5% 以下",
+      "-10% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua60302_cp",
+    "nearby": "條件三：季營業利益超法人預期 (%)",
+    "options": [
+      "全部",
+      "20% 以上",
+      "10% 以上",
+      "0% 以上",
+      "0% 以下",
+      "-10% 以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua90247_xbrl",
+    "nearby": "條件四：季營業利益年增率",
+    "options": [
+      "全部",
+      "20% 以上",
+      "10% 以上",
+      "0% 以上",
+      "0% 以下",
+      "-10% 以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua60281_cp",
+    "nearby": "條件五：財報公佈距今幾天",
+    "options": [
+      "全部",
+      "0 天",
+      "1 天內",
+      "2 天內",
+      "3 天內",
+      "4 天內",
+      "5 天內",
+      "10 天內",
+      "20 天內",
+      "30 天內"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "搜尋表格內容",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  }
+]

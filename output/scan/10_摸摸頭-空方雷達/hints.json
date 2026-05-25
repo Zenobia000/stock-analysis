@@ -1,0 +1,272 @@
+[
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "隱藏 / 顯示選單",
+    "context": "翁傳恩 帳戶和訂閱 21 最新公告 我的訂閱 [股泰驛站]分析模組 上市櫃公司基本資訊 自建圖表 本益比 選股 投資組合 優分析產業新聞 商城 深色主題 [股泰"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "我的最愛",
+    "context": "1 我的最愛 1"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "台泥 1101 24.1-0.41%05/22 收盤價| 上市| 股本：752.3億| 水泥水泥價格低碳建材 最新財報：2026年Q1| 月營收：2026年04"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1101 台泥"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1102 亞泥"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1103 嘉泥"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1104 環泥"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1108 幸福"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1109 信大"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1110 東泥"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1201 味全"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1203 味王"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1210 大成"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1215 卜蜂"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1218 泰山"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1219 福壽"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1227 佳格"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1229 聯華"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1231 聯華食"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1232 大統益"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1234 黑松"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1236 宏亞"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1256 鮮活果汁-KY"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1268 漢來美食"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1301 台塑"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1304 台聚"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1305 華夏"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1307 三芳"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1308 亞聚"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1309 台達化"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1313 聯成"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1314 中石化"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1319 東陽"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1323 永裕"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1326 台化"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1336 台翰"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1340 勝悅-KY"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1410 南染"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1414 東和"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1419 新紡"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1423 利華"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1432 大魯閣"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1434 福懋"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1436 華友聯"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1440 南紡"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1446 宏和"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1449 佳和"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1452 宏益"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1464 得力"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1466 聚隆"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1476 儒鴻"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1477 聚陽"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "加入我的最愛",
+    "context": "1503 士電"
+  },
+  {
+    "selector": "[title]:not([title=\"\"])",
+    "text": "複製到剪貼簿（Excel 格式）",
+    "context": "複製"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "cls": "fa-fw far fa-chart-bar",
+    "tag": "I",
+    "title": "",
+    "w": 18,
+    "h": 14
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 431
+  },
+  {
+    "cls": "dashboard-chart column",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 431
+  },
+  {
+    "cls": "dashboard-chart column",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 431
+  },
+  {
+    "cls": "dashboard-chart column",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 431
+  },
+  {
+    "cls": "dashboard-chart column",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 400
+  }
+]

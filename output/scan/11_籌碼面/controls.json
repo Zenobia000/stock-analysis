@@ -1,0 +1,42 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "",
+    "nearby": "法人動向",
+    "options": [
+      "近 1 日",
+      "近 5 日",
+      "近 10 日",
+      "近 20 日",
+      "近 60 日",
+      "近 120 日",
+      "近 240 日"
+    ],
+    "cls": ""
+  }
+]

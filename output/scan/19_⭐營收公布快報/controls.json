@@ -1,0 +1,121 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua70268_cp",
+    "nearby": "條件一：累計營收超法人預期 (%)",
+    "options": [
+      "全部",
+      "50% 以上",
+      "20% 以上",
+      "0% 以上",
+      "0% 含以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua70307_cp",
+    "nearby": "條件二：超預期幅度上升下降 (%)",
+    "options": [
+      "全部",
+      "上升 1% 以上",
+      "上升 0% 以上",
+      "下降 0% 以上",
+      "下降 1% 以上"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua70263_cp",
+    "nearby": "條件三：近 12 月營收合計年增率",
+    "options": [
+      "全部",
+      "50% 以上",
+      "20% 以上",
+      "0% 以上",
+      "0% 含以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua70030_cp",
+    "nearby": "條件四：年增率",
+    "options": [
+      "全部",
+      "50% 以上",
+      "20% 以上",
+      "0% 以上",
+      "0% 含以下",
+      "-20% 以下"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "label": "ua70037_cp",
+    "nearby": "條件五：創新高",
+    "options": [
+      "全部",
+      "是",
+      "否"
+    ],
+    "cls": ""
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "搜尋表格內容",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "growth_rate",
+    "nearby": "年成長率假設",
+    "options": [],
+    "cls": "ua-input"
+  }
+]

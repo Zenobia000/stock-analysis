@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}股泰驛站 rebuild{% endblock %}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+  <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+  <style>
+    body { background:#f4f5f7; font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif; }
+    .tab-strip { background:#fff; border-bottom:1px solid #dee2e6; overflow-x:auto; white-space:nowrap; padding: .5rem .75rem; }
+    .tab-strip .nav-link { display:inline-block; padding:.3rem .75rem; margin-right:.25rem; color:#495057; text-decoration:none; border-radius:4px; font-size:.9rem; }
+    .tab-strip .nav-link.active { background:#0d6efd; color:#fff; }
+    .tab-strip .nav-link:hover:not(.active) { background:#e9ecef; }
+    .stock-bar { background:#fff; padding:.5rem .75rem; border-bottom:1px solid #dee2e6; }
+    .stock-bar input { max-width:180px; }
+    .block-card { border:1px solid #e0e3e8; box-shadow:0 1px 2px rgba(0,0,0,.04); margin-bottom:1rem; }
+    .block-card .card-header { background:#fafbfc; font-size:.95rem; padding:.5rem .75rem; }
+    .block-wrap { padding:.5rem; }
+    .placeholder { border-style:dashed; border-color:#ffc107; }
+    code { font-size:.85em; }
+    pre { font-size:.78em; max-height:300px; overflow:auto; }
+    details summary { cursor:pointer; }
+    /* 3.6.6 skeleton: subtle pulse instead of spinner-only */
+    .block-placeholder { position:relative; overflow:hidden; }
+    .block-placeholder .skeleton-bar {
+      height:14px; background:linear-gradient(90deg,#eef0f3 0%,#e0e3e8 50%,#eef0f3 100%);
+      background-size:200% 100%; border-radius:3px; margin:.4rem .6rem;
+      animation: sk-pulse 1.4s ease-in-out infinite;
+    }
+    @keyframes sk-pulse { 0%{background-position:200% 0;} 100%{background-position:-200% 0;} }
+    .recent-stocks .badge { cursor:pointer; user-select:none; }
+    .recent-stocks .badge:hover { background:#0d6efd; color:#fff; }
+  </style>
+</head>
+<body>
+{% block body %}{% endblock %}
+</body>
+</html>

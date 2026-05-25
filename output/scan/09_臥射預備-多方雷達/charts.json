@@ -1,0 +1,100 @@
+[
+  {
+    "cls": "fa-fw far fa-chart-bar",
+    "tag": "I",
+    "title": "",
+    "w": 18,
+    "h": 14
+  },
+  {
+    "cls": "daily dashboard-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "weekly dashboard-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "monthly dashboard-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 220,
+    "h": 222
+  },
+  {
+    "cls": "radar-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 1342,
+    "h": 450
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 734
+  },
+  {
+    "cls": "dashboard-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 600
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 600
+  },
+  {
+    "cls": "ua-highcharts",
+    "tag": "DIV",
+    "title": "",
+    "w": 679,
+    "h": 734
+  },
+  {
+    "cls": "dashboard-chart",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 600
+  },
+  {
+    "cls": "highcharts-container",
+    "tag": "DIV",
+    "title": "",
+    "w": 649,
+    "h": 600
+  }
+]

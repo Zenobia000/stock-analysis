@@ -1,0 +1,242 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭攻擊",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭摜壓",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "EMA多頭排列",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "當日週轉率前100名",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "近日週轉率前100名",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "股價>TU",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "股價>TM",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "股價>TD",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "周守有守",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "月守有守",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 01",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 02",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 03",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 04",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 05",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "符合 我的最愛 06",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭攻擊",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭摜壓",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "可輸入日期 / 標題 / 想法 / 決策",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  }
+]

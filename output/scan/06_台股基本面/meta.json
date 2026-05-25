@@ -1,0 +1,17 @@
+{
+  "index": 6,
+  "tab": "台股基本面",
+  "dir": "06_台股基本面",
+  "url": "https://pro.uanalyze.com.tw/lab/dashboard/tumdpro/_twfundamental",
+  "title": "優分析 UAnalyze 達人策略－台股基本面",
+  "pageHeight": 1000,
+  "hintCount": 1,
+  "tableCount": 0,
+  "chartCount": 16,
+  "controlCount": 1,
+  "headings": [
+    "翁傳恩"
+  ],
+  "cardTitles": [],
+  "networkCount": 7
+}

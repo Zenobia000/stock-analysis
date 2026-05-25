@@ -1,0 +1,33 @@
+[
+  {
+    "url": "https://api.uanalyze.com.tw/user/laboratories/tumdpro/affiliates/iposchedule",
+    "method": "GET",
+    "status": 200,
+    "type": "application/json",
+    "size": 2143,
+    "body_preview": "{\"status\":\"success\",\"data\":{\"id\":23694,\"title\":\"\\u516c\\u958b\\u7533\\u8cfc\\u8cc7\\u8a0a\",\"layout\":null,\"customized\":0,\"sort\":119,\"category\":6,\"pathname\":\"iposchedule\",\"alias\":\"\",\"master\":{\"id\":294,\"name\":\"\\u516c\\u958b\\u7533\\u8cfc\\u8cc7\\u8a0a\",\"model\":\"\",\"type\":\"collection\",\"column\":\"\",\"pathname\":\"iposchedule\",\"seo\":\"\",\"category\":\"6\",\"single_type\":\"chart\",\"single_options\":null,\"alias\":\"\",\"credit_period\":0,\"affiliated_products\":[]},\"avatar\":{\"url\":\"https:\\/\\/api.uanalyze.com.tw\\/storage\\/avatar\\/product\\/294\\/ZOKFL5awmCvo0ZSPtbOUJcVrNpPip1neUndLWHFz.jpeg\"},\"deadline\":\"2027-02-02 00:00:00\",\"available\":1,\"singles\":[{\"id\":293,\"name\":\"\\u65b0\\u80a1\\u62bd\\u7c64\\u65e5\\u7a0b\\u8868\",\"column\":\"col-xs-12 col-sm-12 col-md-12\",\"model\":\"IPOSchedule\",\"single_options\":\"{\\r\\n    \\\"crawler_api\\\": true,\\r\\n    \\\"noStock\\\": true\\r\\n}\",\"single_type\":\"dataTable\",\"sort\":0,\"alias\":\"\",\"credit_period\":0,\"installed\":1,\"deadline\":\"2027-02-02 00:00:00\",\"available\":1},{\"id\":864,\"name\":\"\\u500b\\u80a1\\u7814\\u7a76\\u7b46\\u8a18\",\"column\":\"col-xs-12 col-sm-12 col-md-6\",\"model\":\"stock_note\",\"single_options\":\"{\\\"no_need_fetch_data\\\":true}\",\"single_type\":\"stockNote\",\"sort\":1,\"alias\":\"\",\"credit_period\":0,\"installed\":1,\"deadline\":\"2027-02-02 00:00:00\",\"available\":1}],\"products\":[{\"sort\":0,\"id\":293,\"name\":\"\\u65b0\\u80a1\\u62bd\\u7c64\\u65e5\\u7a0b\\u8868\",\"model\":\"IPOSchedule\",\"type\":\"single\",\"faq\":null,\"column\":\"col-xs-12 col-sm-12 col-md-12\",\"date_range\":\"\",\"pathname\":\"\",\"seo\":\"\",\"inflated\":0,\"category\":\"1\",\"single_type\":\"dataTable\",\"single_options\":\"{\\r\\n    \\\"crawler_api\\\": true,\\r\\n    \\\"noStock\\\": true\\r\\n}\",\"alias\":\"\",\"credit_period\":0,\"installed\":1,\"deadline\":\"2027-02-02 00:00:00\",\"available\":1},{\"sort\":1,\"id\":864,\"name\":\"\\u500b\\u80a1\\u7814\\u7a76\\u7b46\\u8a18\",\"model\":\"stock_note\",\"type\":\"single\",\"faq\":null,\"column\":\"col-xs-12 col-sm-12 col-md-6\",\"date_range\":\"\",\"pathname\":\"\",\"seo\":\"\",\"inflated\":0,\"category\":\"1\",\"single_type\":\"stockNote\",\"single_options\":\"{\\\"no_need_fetch_data\\\":true}\",\"alias\":\"\",\"credit_period\":0,\"installed\":1,\"deadline\":\"2027-02-02 00:00:00\",\"available\":1}]},\"uri\":\"user\\/laboratories\\/tumdpro\\/affiliates\\/iposchedule\",\"method\":\"GET\"}"
+  },
+  {
+    "url": "https://api.uanalyze.com.tw/user/lab_setting/radar/stock_note",
+    "method": "GET",
+    "status": 200,
+    "type": "application/json",
+    "size": 118,
+    "body_preview": "{\"status\":\"success\",\"data\":{\"api\":\"stock_note\",\"data\":[]},\"uri\":\"user\\/lab_setting\\/radar\\/stock_note\",\"method\":\"GET\"}"
+  },
+  {
+    "url": "https://cronjob.uanalyze.com.tw/data_fetch/api/IPOSchedule",
+    "method": "GET",
+    "status": 200,
+    "type": "application/json; charset=UTF-8",
+    "size": 211025
+  },
+  {
+    "url": "https://api.uanalyze.com.tw/user/tracking",
+    "method": "POST",
+    "status": 200,
+    "type": "application/json",
+    "size": 69,
+    "body_preview": "{\"status\":\"success\",\"data\":[],\"uri\":\"user\\/tracking\",\"method\":\"POST\"}"
+  }
+]

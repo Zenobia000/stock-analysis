@@ -1,0 +1,170 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "你想找什麼？",
+    "nearby": "",
+    "options": [],
+    "cls": "ua-input"
+  },
+  {
+    "tag": "DIV",
+    "type": "",
+    "label": "",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__container"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "label": "股票代碼或名稱",
+    "nearby": "",
+    "options": [],
+    "cls": "react-autosuggest__input"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭攻擊",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭摜壓",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭攻擊",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭摜壓",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭攻擊",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭摜壓",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空頭優勢",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "多方缺口",
+    "options": [],
+    "cls": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "label": "filter",
+    "nearby": "空方缺口",
+    "options": [],
+    "cls": ""
+  }
+]
