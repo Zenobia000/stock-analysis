@@ -1,47 +1,90 @@
-# uanalyze 股泰驛站 rebuild
+# stock_analysis · uanalyze 股泰驛站 rebuild (v2)
 
-把 `pro.uanalyze.com.tw/lab/dashboard/tumdpro/*` 全部 31 個 tab / 266 個 block 重建成自家 FastAPI + Plotly 儀表板,只給自己用。
+React + TypeScript + FastAPI quant-style dashboard mirroring 31 tabs / 266 blocks from `pro.uanalyze.com.tw/lab/dashboard/tumdpro/*`. 只給自己用。
+
+**v2 (2026-05-25)** — rewrote the Jinja2 + Plotly MVP into a React SPA with a JSON API backend. Refinitiv-style dark theme (`#0F1419` + cyan/orange). Charts: Apache ECharts (148 generic) + TradingView Lightweight Charts (K-line).
 
 ## 狀態
 
-* Phase 3 完成 @ 2026-05-25,266/266 block 全綠
-* 詳細達成率 → `docs/phase3_completion.md`
-* 怎麼跑起來 → `docs/rebuild_runbook.md`
-* WBS 與估時 → `docs/wbs.md`
+* v2 React + FastAPI 重構完成 @ 2026-05-25
+* MVP v1 可回退:`git checkout mvp-jinja2-final`
+* WBS → `docs/wbs.md`
 
 ## 快速起步
 
-```powershell
-poetry install
-poetry run playwright install chromium     # 首次
-poetry run python scripts/login.py         # 寫 storage_state.json
-poetry run uvicorn app.main:app --reload --port 8000
+```bash
+uv sync                                  # Python deps
+cd apps/web && npm install               # Frontend deps
+
+uv run python scripts/login.py           # 寫 storage_state.json (cookies)
+
+./run.sh                                 # 同時啟動 API + Vite
 ```
 
-開 http://127.0.0.1:8000
+開 http://localhost:5180/
 
-## 架構一句話
-
-`output/analysis/blocks_per_tab.json`(用 `scripts/extract_blocks.py` 抽出)是 single source of truth → `app/layout.py` 載入 → `app/main.py` 走 htmx lazy load → `app/components/<type>.py` 用 `@register("type")` 註冊 renderer → 共用 `app/labels.py` 處理 raw 編碼 → `app/client.py` 帶 cookies 打 cronjob 並磁碟快取。
-
-要加新 block type,新建 `app/components/<your>.py`,`@register` 然後在 `__init__.py` 加一行 import。
-
-## Layout
+## 架構
 
 ```
-app/                  FastAPI + components + helpers
-docs/                 wbs, completion, runbook
-scripts/              login, deep_scan, extract_blocks, verify_rebuild
-output/analysis/      blocks_per_tab.json + api catalog
-output/scan/          per-tab DOM/network/screenshots
-output/explore/       phase 1 探索快照
-.cache/               httpx 磁碟快取
-logs/render.log       per-block ok/err 結構化日誌
-storage_state.json    Playwright cookies(.gitignore!)
-.env                  UA_EMAIL / UA_PASSWORD / DEFAULT_STOCK_ID
+apps/
+├── api/                       FastAPI v2 — pure JSON
+│   └── src/api/
+│       ├── main.py            CORS + router mount
+│       ├── core/              config / layout / labels / logging
+│       ├── clients/uanalyze   httpx + cookie + disk cache
+│       ├── routers/           /api/v2/{tabs,blocks,stocks}
+│       ├── services/          block_service.py (fetch + normalise)
+│       └── schemas/           Pydantic models
+└── web/                       React + Vite + Tailwind
+    └── src/
+        ├── api/               typed client + TanStack Query hooks
+        ├── styles/globals.css design tokens (CSS vars)
+        ├── lib/               echartsTheme / period / format / store
+        ├── components/        ui/* + layout/* (Card, TabStrip, StockBar)
+        └── features/
+            ├── tabs/          TabPage
+            └── blocks/
+                ├── BlockCard.tsx      lazy-loaded card shell
+                ├── BlockRenderer.tsx  type → component dispatch
+                └── renderers/         one file per block type
+
+output/analysis/blocks_per_tab.json   single source of truth (layouts)
+scripts/                              login, probe, extract, verify
+docs/                                 wbs, completion, runbook
+storage_state.json                    Playwright cookies (.gitignore!)
 ```
+
+Data flow: `blocks_per_tab.json` → `core.layout` → `routers/tabs` → React `useTab()` →
+React `useBlockData()` → `routers/blocks/data` → `services.block_service.resolve_block()` → `clients.uanalyze.UanalyzeClient.get_dataset()` (httpx + cache).
+
+## API
+
+| Endpoint | Returns |
+|---|---|
+| `GET /api/v2/tabs` | `TabSummary[]` |
+| `GET /api/v2/tabs/{slug}` | `TabDetail` |
+| `GET /api/v2/blocks/{tab}/{idx}/data?stock_id=...` | `BlockData` |
+
+OpenAPI: http://localhost:8000/docs
+
+## 圖表特性 (v2)
+
+- 滑鼠滾輪縮放、拖曳平移、雙擊 reset
+- 十字準星 + tooltip
+- 暗色主題（Refinitiv 風）
+- 標題在 Card.Header,不重疊圖表 (修了 v1 痛點)
+- K 線專用套件: TradingView Lightweight Charts
+- 通用圖表: Apache ECharts (dataZoom slider + inside zoom)
+
+## 已實作 renderer
+
+`chart` / `kLine` / `klineThree` / `eventLabelKLine` / `dataTable` / `table` / `industryEventLabel` / `filterTable2` / `content` / `news` / `score` / `chip` / `selection` / `companyInfo` / `stockNote`
+
+## Fallback (RawPayloadDebug)
+
+`comboChart` (4) / `stockComparison` (1) / `radarSelection` (2) / `calculator` (1) — 顯示資料骨架,不阻擋頁面渲染。P2 補做。
 
 ## 注意
 
-* 僅自用,不對外。法律 / TOS 風險見 `docs/wbs.md` R6。
+* 僅自用,不對外。
 * cookie 24h~7d 過期,重跑 `scripts/login.py`。

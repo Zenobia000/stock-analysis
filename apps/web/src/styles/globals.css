@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Background layers (Refinitiv深灰) */
+  --bg-base:        #0F1419;
+  --bg-surface:     #1A1F26;
+  --bg-elevated:    #232931;
+  --bg-hover:       #2A323D;
+
+  /* Borders */
+  --border-subtle:  #1F2937;
+  --border-default: #2D3748;
+  --border-strong:  #4A5568;
+
+  /* Text */
+  --text-primary:   #D1D5DB;
+  --text-secondary: #9CA3AF;
+  --text-muted:     #6B7280;
+  --text-disabled:  #4B5563;
+
+  /* Accent (藍 + 暖橘) */
+  --accent-primary: #4FC3F7;
+  --accent-warm:    #FFB74D;
+
+  /* Semantic (台股紅漲綠跌) */
+  --color-up:       #EF5350;
+  --color-down:     #26A69A;
+  --color-flat:     #9CA3AF;
+  --color-warning:  #FFB74D;
+  --color-danger:   #F44336;
+  --color-info:     #4FC3F7;
+
+  /* Grid / crosshair */
+  --grid-line:      #1F2937;
+  --crosshair:      #4FC3F7;
+
+  /* Font scale */
+  --font-sans: 'Inter', -apple-system, 'Segoe UI', 'Noto Sans TC', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* numeric data: monospace + tabular */
+.num, .mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* compact scrollbars (量化平台慣例) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 0;
+  border: 2px solid var(--bg-base);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Pulse animation for skeleton loaders */
+@keyframes sk-pulse {
+  0%, 100% { opacity: 0.4; }
+  50%      { opacity: 0.85; }
+}
+
+.skeleton {
+  background: var(--bg-elevated);
+  animation: sk-pulse 1.4s ease-in-out infinite;
+}
+
+/* Block grid (12-col) */
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 12px;
+}

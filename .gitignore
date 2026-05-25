@@ -8,13 +8,21 @@ __pycache__/
 *.py[cod]
 *$py.class
 .venv/
+.venv.bak/
 venv/
 .poetry/
 
+# Node
+node_modules/
+.pnpm-store/
+.npm/
+*.tsbuildinfo
+
 # Playwright
 .playwright/
-storage_state.json
+storage_state*.json
 auth.json
+*.cookies.json
 
 # Build / cache
 dist/
@@ -38,3 +46,7 @@ logs/
 Thumbs.db
 .vscode/
 .idea/
+
+# Claude Code session data
+.claude/taskmaster-data/
+.claude/context/

@@ -237,6 +237,35 @@
 
 ---
 
+## 11. v2 React 重構 @ 2026-05-25
+
+**動機:** 解決 v1 三大痛點 — 圖表標題重疊、無滑鼠 zoom、視覺不夠專業。
+
+**範圍:** 全面重構 — Jinja2 + Plotly → React 18 + TS + Vite + ECharts + TradingView Lightweight Charts;後端拆 v2 JSON API。
+
+**完成項目:**
+
+| 階段 | 內容 | 狀態 |
+|------|------|------|
+| Phase 0 | git tag `mvp-jinja2-final` + 刪 `app/templates`/`app/components` | ✅ |
+| Phase A | 重組為 `apps/api/src/api/{core,clients,routers,services,schemas}` + JSON v2 API | ✅ |
+| Phase B | `apps/web/` Vite + React + TanStack Query + Tailwind + Refinitiv design tokens | ✅ |
+| Phase C | ChartBlock (ECharts) / KLineBlock + KLineThreeBlock + EventKLineBlock (TradingView) | ✅ |
+| Phase D | TableBlock / ContentBlock / NewsBlock / ScoreBlock / ChipBlock / SelectionBlock / CompanyInfoBlock / StockNoteBlock | ✅ |
+
+**P2 留作 fallback(RawPayloadDebug 已可看資料骨架):**
+- `comboChart` (4) / `stockComparison` (1) / `radarSelection` (2) / `calculator` (1)
+
+**修正的具體問題:**
+1. ✅ 標題重疊:Plotly 內 title 移除,只留 Card.Header
+2. ✅ 滑鼠 zoom:ECharts dataZoom inside + slider;TradingView 原生 mouseWheel + drag
+3. ✅ 配色:Refinitiv 風(#0F1419 + 藍橘混合)
+4. ✅ 字體:Inter (UI) + JetBrains Mono (數字)
+
+**回退方式:** `git checkout mvp-jinja2-final`
+
+---
+
 ## 10. 立即可動(Next Up,本週)
 
 **Phase 1~4 全部完成 @ 2026-05-25。**
