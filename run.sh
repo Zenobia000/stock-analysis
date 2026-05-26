@@ -14,10 +14,11 @@ sleep 1
 # Activate Python env
 source .venv/bin/activate
 
-# Start backend
+# Start backend (PYTHONPATH points at apps/ so `import api.*` resolves)
 echo "[run.sh] Starting FastAPI on :8000…"
+mkdir -p logs
 (
-  cd apps/api/src
+  cd apps
   PYTHONPATH=. uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
 ) > logs/api.log 2>&1 &
 API_PID=$!

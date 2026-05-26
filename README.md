@@ -8,17 +8,17 @@ React + TypeScript + FastAPI quant-style dashboard mirroring 31 tabs / 266 block
 
 * v2 React + FastAPI 重構完成 @ 2026-05-25
 * MVP v1 可回退:`git checkout mvp-jinja2-final`
-* WBS → `docs/wbs.md`
+* Runbook → `docs/runbook.md`,歷史記錄(WBS / phase findings) → `docs/history/`
 
 ## 快速起步
 
 ```bash
-uv sync                                  # Python deps
-cd apps/web && npm install               # Frontend deps
+uv sync                                       # Python deps
+cd apps/web && npm install                    # Frontend deps
 
-uv run python scripts/login.py           # 寫 storage_state.json (cookies)
+uv run python scripts/ingest/login.py         # 寫 .secrets/storage_state.json (cookies)
 
-./run.sh                                 # 同時啟動 API + Vite
+./run.sh                                      # 同時啟動 API + Vite
 ```
 
 開 http://localhost:5180/
@@ -26,32 +26,48 @@ uv run python scripts/login.py           # 寫 storage_state.json (cookies)
 ## 架構
 
 ```
-apps/
-├── api/                       FastAPI v2 — pure JSON
-│   └── src/api/
-│       ├── main.py            CORS + router mount
-│       ├── core/              config / layout / labels / logging
-│       ├── clients/uanalyze   httpx + cookie + disk cache
-│       ├── routers/           /api/v2/{tabs,blocks,stocks}
-│       ├── services/          block_service.py (fetch + normalise)
-│       └── schemas/           Pydantic models
-└── web/                       React + Vite + Tailwind
-    └── src/
-        ├── api/               typed client + TanStack Query hooks
-        ├── styles/globals.css design tokens (CSS vars)
-        ├── lib/               echartsTheme / period / format / store
-        ├── components/        ui/* + layout/* (Card, TabStrip, StockBar)
-        └── features/
-            ├── tabs/          TabPage
-            └── blocks/
-                ├── BlockCard.tsx      lazy-loaded card shell
-                ├── BlockRenderer.tsx  type → component dispatch
-                └── renderers/         one file per block type
-
-output/analysis/blocks_per_tab.json   single source of truth (layouts)
-scripts/                              login, probe, extract, verify
-docs/                                 wbs, completion, runbook
-storage_state.json                    Playwright cookies (.gitignore!)
+stock_analysis/
+├── apps/
+│   ├── api/                       FastAPI v2 — pure JSON (import root `api`)
+│   │   ├── main.py                CORS + router mount
+│   │   ├── core/                  config / layout / labels / logging
+│   │   ├── clients/uanalyze.py    httpx + cookie + disk cache
+│   │   ├── routers/               /api/v2/{tabs,blocks,stocks}
+│   │   ├── services/              block_service.py (fetch + normalise)
+│   │   └── schemas/               Pydantic models
+│   └── web/                       React + Vite + Tailwind
+│       └── src/
+│           ├── api/               typed client + TanStack Query hooks
+│           ├── styles/globals.css design tokens (CSS vars)
+│           ├── lib/               echartsTheme / period / format / store
+│           ├── components/        ui/* + layout/* (Card, TabStrip, StockBar)
+│           └── features/
+│               ├── tabs/          TabPage
+│               └── blocks/
+│                   ├── BlockCard.tsx       lazy-loaded card shell
+│                   ├── BlockRenderer.tsx   type → component dispatch
+│                   └── renderers/
+│                       ├── chart/          ChartBlock / ComboChartBlock / HeatmapBlock
+│                       ├── kline/          KLineBlock / KLineThreeBlock / EventKLineBlock / KLineCanvas / OverlayLegend
+│                       ├── table/          TableBlock
+│                       ├── text/           ContentBlock / NewsBlock / StockNoteBlock / CompanyInfoBlock
+│                       ├── metric/         ScoreBlock / ChipBlock / SelectionBlock / RadarSelectionBlock / StockComparisonBlock
+│                       └── _debug/         RawPayloadDebug
+├── data/blocks_per_tab.json       runtime input — single source of truth (layouts)
+├── scripts/
+│   ├── ingest/                    login.py, extract_blocks.py (production-critical)
+│   ├── verify/                    verify_rebuild.py, audit_label_mapping.py
+│   └── probe/                     ad-hoc scrape / debug helpers
+├── .secrets/storage_state.json    Playwright cookies (gitignored)
+├── .artifacts/                    scraped artefacts (gitignored: scan/explore/probe/...)
+├── .cache/                        httpx response cache
+├── logs/                          single rotating render.log
+├── docs/
+│   ├── runbook.md                 how to run / debug
+│   ├── history/                   wbs / phase findings / module overview (frozen)
+│   └── strategy/                  quant strategy specs (separate topic)
+├── pyproject.toml  uv.lock        Python project (hatch packages = ["apps/api"])
+└── run.sh                         PYTHONPATH=apps  uvicorn api.main:app + vite
 ```
 
 Data flow: `blocks_per_tab.json` → `core.layout` → `routers/tabs` → React `useTab()` →
@@ -87,4 +103,4 @@ OpenAPI: http://localhost:8000/docs
 ## 注意
 
 * 僅自用,不對外。
-* cookie 24h~7d 過期,重跑 `scripts/login.py`。
+* cookie 24h~7d 過期,重跑 `scripts/ingest/login.py`。

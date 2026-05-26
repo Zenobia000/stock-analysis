@@ -1,20 +1,26 @@
 import type { BlockData, BlockMeta } from '../../api/types';
-import { ChartBlock } from './renderers/ChartBlock';
-import { KLineBlock } from './renderers/KLineBlock';
-import { KLineThreeBlock } from './renderers/KLineThreeBlock';
-import { EventKLineBlock } from './renderers/EventKLineBlock';
-import { TableBlock } from './renderers/TableBlock';
-import { ContentBlock } from './renderers/ContentBlock';
-import { ScoreBlock } from './renderers/ScoreBlock';
-import { NewsBlock } from './renderers/NewsBlock';
-import { ChipBlock } from './renderers/ChipBlock';
-import { StockNoteBlock } from './renderers/StockNoteBlock';
-import { CompanyInfoBlock } from './renderers/CompanyInfoBlock';
-import { SelectionBlock } from './renderers/SelectionBlock';
-import { ComboChartBlock } from './renderers/ComboChartBlock';
-import { StockComparisonBlock } from './renderers/StockComparisonBlock';
-import { RadarSelectionBlock } from './renderers/RadarSelectionBlock';
-import { RawPayloadDebug } from './renderers/RawPayloadDebug';
+
+import { ChartBlock } from './renderers/chart/ChartBlock';
+import { ComboChartBlock } from './renderers/chart/ComboChartBlock';
+
+import { KLineBlock } from './renderers/kline/KLineBlock';
+import { KLineThreeBlock } from './renderers/kline/KLineThreeBlock';
+import { EventKLineBlock } from './renderers/kline/EventKLineBlock';
+
+import { TableBlock } from './renderers/table/TableBlock';
+
+import { ContentBlock } from './renderers/text/ContentBlock';
+import { NewsBlock } from './renderers/text/NewsBlock';
+import { StockNoteBlock } from './renderers/text/StockNoteBlock';
+import { CompanyInfoBlock } from './renderers/text/CompanyInfoBlock';
+
+import { ScoreBlock } from './renderers/metric/ScoreBlock';
+import { ChipBlock } from './renderers/metric/ChipBlock';
+import { SelectionBlock } from './renderers/metric/SelectionBlock';
+import { StockComparisonBlock } from './renderers/metric/StockComparisonBlock';
+import { RadarSelectionBlock } from './renderers/metric/RadarSelectionBlock';
+
+import { RawPayloadDebug } from './renderers/_debug/RawPayloadDebug';
 
 interface Props {
   block: BlockMeta;

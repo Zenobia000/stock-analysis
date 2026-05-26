@@ -19,10 +19,14 @@ node_modules/
 *.tsbuildinfo
 
 # Playwright
+.secrets/
 .playwright/
 storage_state*.json
 auth.json
 *.cookies.json
+
+# Dev artifacts (scraped / probed)
+.artifacts/
 
 # Build / cache
 dist/
@@ -32,10 +36,6 @@ build/
 .mypy_cache/
 .ruff_cache/
 
-# Output (large)
-output/screenshots/
-output/raw/
-output/verify/
 
 # Runtime caches & logs
 .cache/
